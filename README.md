@@ -37,15 +37,18 @@ Currently completing the **PGCP-AI program at CDAC** (AIR 286, CCAT Feb'26), bui
 ---
 
 ## Currently Building
-
-| Area | Status |
-|---|---|
-| Hybrid GraphRAG (Neo4j + Vector Retrieval) | 🚧 In progress : Capstone |
-| Knowledge graph engineering | 🚧 In progress |
-| Computer vision pipelines (detection & segmentation) | ✅ Shipped |
-| Docker & Kubernetes for ML serving | ✅ Shipped |
-| AI observability / MLOps practices | 🚧 In progress |
-| Open-source contributions | 🚧 In progress |
+<div align="center">
+  
+  | Area | Status |
+  |---|---|
+  | Hybrid GraphRAG (Neo4j + Vector Retrieval) | 🚧 In progress : Capstone |
+  | Knowledge graph engineering | 🚧 In progress |
+  | Computer vision pipelines (detection & segmentation) | ✅ Shipped |
+  | Docker & Kubernetes for ML serving | ✅ Shipped |
+  | AI observability / MLOps practices | 🚧 In progress |
+  | Open-source contributions | 🚧 In progress |
+  
+</div>
 
 ---
 
