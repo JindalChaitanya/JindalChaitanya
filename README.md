@@ -7,8 +7,8 @@
 Building production-grade AI systems: retrieval-augmented reasoning, knowledge graphs, and scalable ML infrastructure : not just notebooks that score well.
 
 <p>
-  <a href="https://github.com/JindalChaitanya?tab=repositories">
-    <img src="https://img.shields.io/badge/Open%20Source-AI%20Projects-2b6cb0?style=for-the-badge">
+  <a href="mailto:your.email@example.com">
+    <img src="https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/jindalchaitanya/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white">
@@ -16,6 +16,11 @@ Building production-grade AI systems: retrieval-augmented reasoning, knowledge g
   <a href="https://github.com/JindalChaitanya">
     <img src="https://img.shields.io/github/followers/JindalChaitanya?label=Followers&style=for-the-badge">
   </a>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=JindalChaitanya&show_icons=true&theme=transparent&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=JindalChaitanya&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" />
 </p>
 
 </div>
@@ -37,18 +42,13 @@ Currently completing the **PGCP-AI program at CDAC** (AIR 286, CCAT Feb'26), bui
 ---
 
 ## Currently Building
-<div align="center">
-  
-  | Area | Status |
-  |---|---|
-  | GraphReg: Hybrid GraphRAG (Neo4j + Vector) | ✅ Shipped : Capstone |
-  | Knowledge graph engineering | 🚧 In progress |
-  | Computer vision pipelines (detection & segmentation) | ✅ Shipped |
-  | Docker & Kubernetes for ML serving | ✅ Shipped |
-  | AI observability / MLOps practices | 🚧 In progress |
-  | Open-source contributions | 🚧 In progress |
-  
-</div>
+
+- 🚧 **Knowledge Graph Engineering**: Expanding expertise in modeling complex relationships using Neo4j and integrating them with LLMs for robust reasoning systems.
+- 🚧 **AI Observability / MLOps Practices**: Exploring tools and practices for monitoring production models, tracking drift, and managing complete ML lifecycles.
+- 🚧 **Open-Source Contributions**: Actively looking to contribute to open-source AI tools and libraries in the RAG and CV ecosystems.
+- ✅ **GraphReg: Hybrid GraphRAG (Neo4j + Vector)**: Successfully shipped capstone project for complex regulatory intelligence.
+- ✅ **Computer Vision Pipelines**: Deployed scalable detection and segmentation workflows.
+- ✅ **Docker & Kubernetes for ML Serving**: Containerized and orchestrated ML services for production readiness.
 
 ---
 
@@ -109,18 +109,22 @@ Dataset engineering toolkit for computer vision preprocessing at scale.
 
 ## Experience & Education
 
-**PGCP-AI, Centre for Development of Advanced Computing (CDAC)** : *2025–Present*
+**PGCP-AI, Centre for Development of Advanced Computing (CDAC)** : *February 2026 – August 2026*
 AIR 286 (CCAT 2026). 900+ hour program covering ML, deep learning, NLP, computer vision, Spark, Kafka, MLOps, cloud, and Kubernetes.
 
-**B.Tech, Computer Science & Engineering** : JSS Academy of Technical Education, Noida : *2020–2024*
+**B.Tech, Computer Science & Engineering** : JSS Academy of Technical Education, Noida : *2020–2025*
 
-**Trainee, Droisys** : *Apr 2025–Present*
-Built custom data-processing tools cutting prep time by ~50%; automated validation for large-scale datasets; optimized CV preprocessing pipelines.
+**Associate Data Analyst, Droisys** : *April 2025 – February 2026*
+- Engineered custom data-processing pipelines, reducing dataset preparation time by ~50%.
+- Automated data validation logic for large-scale datasets to ensure high-quality model inputs.
+- Optimized computer vision preprocessing workflows to scale seamlessly across enterprise deployments.
 
-**Python AI Intern, Droisys** : *Jan–May 2024*
-Fine-tuned YOLOv8 across diverse datasets; built a Django movie-recommendation app; implemented image-enhancement modules (Retinex, custom filters).
+**Python AI Intern, Droisys** : *January 2024 – May 2024*
+- Fine-tuned YOLOv8 architectures across diverse datasets for custom object detection tasks.
+- Architected and deployed a Django-based movie recommendation application.
+- Implemented core image-enhancement modules (Retinex algorithm, custom filters) for computer vision pipelines.
 
-**ML Summer School, Amazon India** : *Jul 2023*
+**ML Summer School, Amazon India** : *July 2023 – October 2023*
 Intensive training in deep learning, reinforcement learning, GANs, and NLP on AWS SageMaker.
 
 ---
@@ -134,19 +138,22 @@ Intensive training in deep learning, reinforcement learning, GANs, and NLP on AW
 ![YOLO](https://img.shields.io/badge/YOLO-black?style=flat-square)
 
 **LLMs, RAG & Agents**
-![LangChain](https://img.shields.io/badge/LangChain-black?style=flat-square)
+![LangChain](https://img.shields.io/badge/LangChain-black?style=flat-square&logo=langchain)
 ![LangGraph](https://img.shields.io/badge/LangGraph-black?style=flat-square)
 ![LlamaIndex](https://img.shields.io/badge/LlamaIndex-black?style=flat-square)
 ![Neo4j](https://img.shields.io/badge/Neo4j-black?style=flat-square&logo=neo4j)
-![Qdrant](https://img.shields.io/badge/Qdrant-black?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-black?style=flat-square&logo=qdrant)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-black?style=flat-square&logo=chroma)
 ![HuggingFace](https://img.shields.io/badge/HuggingFace-black?style=flat-square&logo=huggingface)
 
-**Backend & Data**
+**Backend, Data & Frontend**
 ![FastAPI](https://img.shields.io/badge/FastAPI-black?style=flat-square&logo=fastapi)
 ![Flask](https://img.shields.io/badge/Flask-black?style=flat-square&logo=flask)
 ![Django](https://img.shields.io/badge/Django-black?style=flat-square&logo=django)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-black?style=flat-square&logo=postgresql)
 ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-black?style=flat-square&logo=apachespark)
+![React](https://img.shields.io/badge/React-black?style=flat-square&logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-black?style=flat-square&logo=tailwindcss)
 
 **Infrastructure**
 ![Docker](https://img.shields.io/badge/Docker-black?style=flat-square&logo=docker)
