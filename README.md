@@ -41,7 +41,7 @@ Currently completing the **PGCP-AI program at CDAC** (AIR 286, CCAT Feb'26), bui
   
   | Area | Status |
   |---|---|
-  | Hybrid GraphRAG (Neo4j + Vector Retrieval) | 🚧 In progress : Capstone |
+  | GraphReg: Hybrid GraphRAG (Neo4j + Vector) | ✅ Shipped : Capstone |
   | Knowledge graph engineering | 🚧 In progress |
   | Computer vision pipelines (detection & segmentation) | ✅ Shipped |
   | Docker & Kubernetes for ML serving | ✅ Shipped |
@@ -54,10 +54,16 @@ Currently completing the **PGCP-AI program at CDAC** (AIR 286, CCAT Feb'26), bui
 
 ## Featured Projects
 
-### 🌐 GraphRegAI *(in progress)*
-Hybrid GraphRAG platform for regulatory intelligence, combining knowledge graphs with vector retrieval for auditable, source-grounded answers.
+### [🌐 GraphReg](https://github.com/JindalChaitanya/GraphReg)
+Enterprise-grade, hybrid Graph + Vector RAG platform engineered specifically for complex regulatory compliance text (e.g., SEBI, RBI circulars).
 
-**Stack:** `Neo4j` · `Qdrant` · `BGE-M3` · `LlamaIndex` · `FastAPI` · `Docker`
+- **Layout-aware parsing** with IBM Docling to preserve schedules and tables
+- **Neural zero-shot entity extraction** with GLiNER for precise legal entities
+- **2-hop property graph traversal** alongside top-k semantic vector search
+- **Cross-encoder reranking** with ms-marco-MiniLM to ensure context precision
+- **React Web UI** providing citation-backed, auditable LLM outputs
+
+**Stack:** `Neo4j` · `Qdrant/Chroma` · `BGE-M3` · `LangChain` · `FastAPI` · `React` · `Docker`
 
 > Flagship capstone project for the CDAC PGCP-AI program.
 
