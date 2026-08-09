@@ -10,7 +10,7 @@ Building production-grade AI systems: retrieval-augmented reasoning, knowledge g
   <a href="https://github.com/JindalChaitanya?tab=repositories">
     <img src="https://img.shields.io/badge/Open%20Source-AI%20Projects-2b6cb0?style=for-the-badge">
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:chaitanya.jindal2002@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   <a href="https://www.linkedin.com/in/jindalchaitanya/">
