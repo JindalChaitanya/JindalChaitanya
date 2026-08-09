@@ -7,6 +7,9 @@
 Building production-grade AI systems: retrieval-augmented reasoning, knowledge graphs, and scalable ML infrastructure : not just notebooks that score well.
 
 <p>
+  <a href="https://github.com/JindalChaitanya?tab=repositories">
+    <img src="https://img.shields.io/badge/Open%20Source-AI%20Projects-2b6cb0?style=for-the-badge">
+  </a>
   <a href="mailto:your.email@example.com">
     <img src="https://img.shields.io/badge/Email-Contact_Me-ea4335?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
@@ -42,13 +45,18 @@ Currently completing the **PGCP-AI program at CDAC** (AIR 286, CCAT Feb'26), bui
 ---
 
 ## Currently Building
+<div align="center">
 
-- 🚧 **Knowledge Graph Engineering**: Expanding expertise in modeling complex relationships using Neo4j and integrating them with LLMs for robust reasoning systems.
-- 🚧 **AI Observability / MLOps Practices**: Exploring tools and practices for monitoring production models, tracking drift, and managing complete ML lifecycles.
-- 🚧 **Open-Source Contributions**: Actively looking to contribute to open-source AI tools and libraries in the RAG and CV ecosystems.
-- ✅ **GraphReg: Hybrid GraphRAG (Neo4j + Vector)**: Successfully shipped capstone project for complex regulatory intelligence.
-- ✅ **Computer Vision Pipelines**: Deployed scalable detection and segmentation workflows.
-- ✅ **Docker & Kubernetes for ML Serving**: Containerized and orchestrated ML services for production readiness.
+  | Area | Status |
+  |---|---|
+  | GraphReg: Hybrid GraphRAG (Neo4j + Vector) | ✅ Shipped : Capstone |
+  | Knowledge graph engineering | 🚧 In progress |
+  | Computer vision pipelines (detection & segmentation) | ✅ Shipped |
+  | Docker & Kubernetes for ML serving | ✅ Shipped |
+  | AI observability / MLOps practices | 🚧 In progress |
+  | Open-source contributions | 🚧 In progress |
+
+</div>
 
 ---
 
